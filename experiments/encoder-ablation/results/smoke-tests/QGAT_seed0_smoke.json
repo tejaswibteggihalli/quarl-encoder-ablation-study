@@ -1,0 +1,31 @@
+{
+  "evidence_type": "smoke_test",
+  "encoder": "QGAT",
+  "seed": 0,
+  "iterations": 3,
+  "training_circuit": "tof_5",
+  "test_seconds": 60,
+  "source_commit": "bee485f5",
+  "source_notebook": "PPO_QGAT_full_test.ipynb",
+  "training_minutes_reported": 2.0,
+  "total_parameters_reported": 1012777,
+  "tests": {
+    "iter0__tof_5": {
+      "original": 105,
+      "best": 105
+    },
+    "final__tof_5": {
+      "original": 105,
+      "best": 105
+    },
+    "final__barenco_tof_3": {
+      "original": 58,
+      "best": 58
+    }
+  },
+  "limitations": [
+    "This three-iteration seed-0 smoke test is not a full seed-1 study run.",
+    "Only tof_5 and one held-out circuit were searched.",
+    "The reported parameter count is not confirmed against the full-run action-space configuration."
+  ]
+}

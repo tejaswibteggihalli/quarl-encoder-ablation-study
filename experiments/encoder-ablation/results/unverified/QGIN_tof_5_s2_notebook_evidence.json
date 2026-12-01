@@ -1,0 +1,56 @@
+{
+  "evidence_type": "saved_notebook_execution_output",
+  "verified_as_standalone_run": false,
+  "run_completed_in_notebook": true,
+  "encoder": "QGIN",
+  "seed": 2,
+  "iterations": 100,
+  "training_circuit": "tof_5",
+  "test_seconds": 240,
+  "platform": "Colab",
+  "gpu_reported": "Tesla T4, 15360 MiB",
+  "source_commit": "bee485f5",
+  "training_minutes_reported": 60.1,
+  "state_dict_tensor_count_reported": 1082894,
+  "trainable_parameter_count_inferred": 1080064,
+  "non_parameter_buffer_count": 2830,
+  "parameter_count_difference_explained": true,
+  "parameter_count_note": "The notebook sums all model_state_dict tensors, including BatchNorm running statistics/counters and fixed epsilon buffers; subtracting the 2830 expected buffers implies 1080064 trainable parameters, matching seed 1. No seed-2 checkpoint is available to independently verify the inference.",
+  "source_notebook": "PPO_QGIN_final.ipynb",
+  "source_notebook_sha256": "7451243e429ee097fac182fdec05ed7b73cd6fb1bf1d3742bd82e595c35599ec",
+  "tests": {
+    "iter0__tof_5": {
+      "original": 105,
+      "best": 105
+    },
+    "final__tof_5": {
+      "original": 105,
+      "best": 75
+    },
+    "final__barenco_tof_3": {
+      "original": 58,
+      "best": 46
+    },
+    "final__barenco_tof_4": {
+      "original": 114,
+      "best": 90
+    },
+    "final__vbe_adder_3": {
+      "original": 150,
+      "best": 112
+    },
+    "final__rc_adder_6": {
+      "original": 200,
+      "best": 190
+    },
+    "final__mod_red_21": {
+      "original": 278,
+      "best": 270
+    }
+  },
+  "limitations": [
+    "No standalone result JSON, checkpoint, or full log was found.",
+    "CPU model and vCPU count were not recorded in the notebook output.",
+    "Do not pool with seed 1 for timing-sensitive comparisons because CPU/vCPU comparability cannot be verified."
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "tests": {
+    "iter0__tof_5": {
+      "original": 105,
+      "best": 105,
+      "reduction_pct": 0.0,
+      "minutes": 5.5,
+      "exit_code": 124,
+      "machine": {
+        "gpu": "Tesla T4, 15360 MiB",
+        "cpu": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+        "vcpus": 2
+      }
+    },
+    "final__tof_5": {
+      "original": 105,
+      "best": 81,
+      "reduction_pct": 22.9,
+      "minutes": 5.5,
+      "exit_code": 124,
+      "machine": {
+        "gpu": "Tesla T4, 15360 MiB",
+        "cpu": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+        "vcpus": 2
+      }
+    },
+    "final__barenco_tof_3": {
+      "original": 58,
+      "best": 46,
+      "reduction_pct": 20.7,
+      "minutes": 5.5,
+      "exit_code": 124,
+      "machine": {
+        "gpu": "Tesla T4, 15360 MiB",
+        "cpu": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+        "vcpus": 2
+      }
+    },
+    "final__barenco_tof_4": {
+      "original": 114,
+      "best": 98,
+      "reduction_pct": 14.0,
+      "minutes": 5.5,
+      "exit_code": 124,
+      "machine": {
+        "gpu": "Tesla T4, 15360 MiB",
+        "cpu": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+        "vcpus": 2
+      }
+    },
+    "final__vbe_adder_3": {
+      "original": 150,
+      "best": 114,
+      "reduction_pct": 24.0,
+      "minutes": 5.5,
+      "exit_code": 124,
+      "machine": {
+        "gpu": "Tesla T4, 15360 MiB",
+        "cpu": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+        "vcpus": 2
+      }
+    },
+    "final__rc_adder_6": {
+      "original": 200,
+      "best": 200,
+      "reduction_pct": 0.0,
+      "minutes": 5.5,
+      "exit_code": 124,
+      "machine": {
+        "gpu": "Tesla T4, 15360 MiB",
+        "cpu": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+        "vcpus": 2
+      }
+    },
+    "final__mod_red_21": {
+      "original": 278,
+      "best": 258,
+      "reduction_pct": 7.2,
+      "minutes": 5.5,
+      "exit_code": 124,
+      "machine": {
+        "gpu": "Tesla T4, 15360 MiB",
+        "cpu": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+        "vcpus": 2
+      }
+    }
+  },
+  "enc": "QGIN",
+  "seed": 1,
+  "iters": 100,
+  "circuit": "tof_5",
+  "test_sec": 240,
+  "search_step_args": "",
+  "platform": "colab",
+  "commit": "bee485f5",
+  "sessions": [
+    {
+      "gpu": "Tesla T4, 15360 MiB",
+      "cpu": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+      "vcpus": 2
+    }
+  ],
+  "train_minutes": 52.1,
+  "training_commit": "57287517a2c4ef989806ebc17e637ab0a1c4062c",
+  "machine": {
+    "gpu": "Tesla T4, 15360 MiB"
+  },
+  "training_platform": "colab",
+  "param_count": 1080064,
+  "encoder_param_count": 120960,
+  "done": true
+}

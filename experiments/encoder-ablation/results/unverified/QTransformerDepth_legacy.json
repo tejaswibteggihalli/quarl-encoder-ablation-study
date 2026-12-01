@@ -1,0 +1,15 @@
+{
+  "encoder": "QTransformerDepth",
+  "seed": 1,
+  "circuit": "tof_5",
+  "train_iters": 100,
+  "test_sec": 240,
+  "iter_0": {
+    "first_reported_cost": 105,
+    "lowest_cost": 101
+  },
+  "iter_99": {
+    "first_reported_cost": 105,
+    "lowest_cost": 103
+  }
+}

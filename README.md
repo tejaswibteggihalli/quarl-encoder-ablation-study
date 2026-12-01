@@ -1,7 +1,13 @@
-# The Quartz Quantum Circuit Optimizer
+# Quarl Encoder Ablation Study
 
-Quartz is a quantum circuit optimizer that automatically generates and verifies circuit transformations for an arbitrary quantum gate set. To optimize an input quantum circuit, Quartz uses these auto-generated circuit transformations to construct a search space of functionally equivalent quantum circuits.
-Quartz uses a cost-based search algorithm to explore the space and discovers highly optimized quantum circuits.
+This research fork studies five PPO encoders for Quarl's quantum circuit optimizer. It is based on Quarl and Quartz; the upstream optimizer documentation and source remain part of this repository.
+
+## Encoder ablation study
+
+See [`experiments/encoder-ablation/README.md`](experiments/encoder-ablation/README.md) for run status, results, provenance, and limitations. The study is supplementary to the original Quarl/Quartz project.
+
+Quartz automatically generates and verifies circuit transformations for an
+arbitrary quantum gate set, then explores equivalent circuits to reduce cost.
 
 ## Install Quartz
 

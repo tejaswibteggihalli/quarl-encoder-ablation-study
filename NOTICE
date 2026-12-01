@@ -1,0 +1,15 @@
+This repository is based on Quarl and Quartz. Original source code, copyright
+notices, and license terms remain with their respective authors and are
+preserved under the Apache License, Version 2.0.
+Upstream projects: https://github.com/quantum-compiler/Quarl and
+https://github.com/quantum-compiler/quartz.
+
+The encoder-ablation study and its results are supplementary research
+materials; they are not results claimed by the original Quarl or Quartz
+authors.
+
+Quartz citation:
+Mingkuan Xu, Zikun Li, Oded Padon, Sina Lin, Jessica Pointing, Auguste Hirth,
+Henry Ma, Jens Palsberg, Alex Aiken, Umut A. Acar, and Zhihao Jia. "Quartz:
+Superoptimization of Quantum Circuits." PLDI 2022.
+https://arxiv.org/abs/2204.09033
