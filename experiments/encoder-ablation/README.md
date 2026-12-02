@@ -25,7 +25,7 @@ with each completed run because model sizes differ substantially. See the
 | --- | --- | --- |
 | QGIN, seed 1 | Complete; standalone result JSON and recovered training metadata | One verified run. See the table below. |
 | QGIN, seed 2 | Complete 100-iteration run and benchmarks in saved notebook output; no standalone JSON/checkpoint/logs | Supplementary evidence. The reported count includes model buffers; CPU/vCPU metadata is missing. |
-| QGNN, seed 1 | Resumed on a T4 from Drive checkpoint `iter_60.pt`; training in progress | No final result yet. The earlier run's 40/100 local checkpoint display is not a total-iteration count. |
+| QGNN, seed 1 | Interrupted again when Colab disconnected the resumed T4 runtime; same-account GPU reconnect was refused due to usage limits | No final result. The latest output showed 36/100 local checkpoint files after 250.6 minutes; this is not a total-iteration count. |
 | QGAT, seed 0 | Three-iteration smoke test | Pipeline check, not a study result. |
 | QGAT, seed 1 | Not yet run | No result available. |
 | QTransformer | No completed local result artifact found | Do not infer a result from the user-reported existence of results elsewhere. |
@@ -41,8 +41,11 @@ reconnect to a GPU. Its last visible progress display showed 40/100 local
 checkpoint files after 272.5 resumed minutes, which is not a total-iteration
 count. On the alternate Colab tab, Drive access was restored and the QGNN
 folder contained `iter_0.pt`, `iter_50.pt`, and `iter_60.pt`. The queue
-verified resuming from `iter_60.pt` at iteration 61 on a T4. This resumed run
-is in progress; it has not produced a final result yet.
+verified resuming from `iter_60.pt` at iteration 61 on a T4. Colab later
+disconnected that runtime at its maximum duration after 250.6 minutes; its
+last output showed 36/100 local checkpoint files. A same-account GPU
+reconnect was refused due to usage limits. The latest Drive checkpoint from
+that session has not been independently verified, and there is no final result.
 
 ## Verified QGIN seed-1 run
 
