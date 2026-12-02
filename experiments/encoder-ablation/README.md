@@ -25,7 +25,7 @@ with each completed run because model sizes differ substantially. See the
 | --- | --- | --- |
 | QGIN, seed 1 | Complete; standalone result JSON and recovered training metadata | One verified run. See the table below. |
 | QGIN, seed 2 | Complete 100-iteration run and benchmarks in saved notebook output; no standalone JSON/checkpoint/logs | Supplementary evidence. The reported count includes model buffers; CPU/vCPU metadata is missing. |
-| QGNN, seed 1 | Interrupted by Colab's maximum runtime; GPU reconnect refused due to account usage limits | No final result. Last visible output showed 40/100 locally counted checkpoints after 272.5 resumed minutes; this is not a total-iteration count. |
+| QGNN, seed 1 | Resumed on a T4 from Drive checkpoint `iter_60.pt`; training in progress | No final result yet. The earlier run's 40/100 local checkpoint display is not a total-iteration count. |
 | QGAT, seed 0 | Three-iteration smoke test | Pipeline check, not a study result. |
 | QGAT, seed 1 | Not yet run | No result available. |
 | QTransformer | No completed local result artifact found | Do not infer a result from the user-reported existence of results elsewhere. |
@@ -35,13 +35,14 @@ The QGNN and QGAT runs must finish before this report can be treated as a
 completed seed-1 comparison. Transformer training is not part of the current
 resume queue and must not be rerun as part of this recovery.
 
-The QGNN resume started from `iter_50.pt`. Colab then terminated the runtime
-at its maximum duration; an immediate GPU reconnect was blocked by the
-account's usage limit. The last visible progress display showed 40/100 local
-checkpoint files after 272.5 resumed minutes. The latest Drive checkpoint
-could not be independently verified after disconnection. Resume from the
-highest verified Drive checkpoint when a T4 runtime is available; do not treat
-the current run as complete or its local checkpoint count as total iterations.
+The first QGNN resume started from `iter_50.pt`; Colab later terminated that
+runtime at its maximum duration and the same account could not immediately
+reconnect to a GPU. Its last visible progress display showed 40/100 local
+checkpoint files after 272.5 resumed minutes, which is not a total-iteration
+count. On the alternate Colab tab, Drive access was restored and the QGNN
+folder contained `iter_0.pt`, `iter_50.pt`, and `iter_60.pt`. The queue
+verified resuming from `iter_60.pt` at iteration 61 on a T4. This resumed run
+is in progress; it has not produced a final result yet.
 
 ## Verified QGIN seed-1 run
 
